@@ -83,7 +83,7 @@ function migrationNotice(){return storageBlocked?"Lokala data kan inte läsas. �
 
 function statusDate(){return data.synced&&!isNaN(Date.parse(data.synced))?new Date(data.synced).toLocaleString('sv-SE',{timeZone:'Europe/Stockholm'}):'Inte hämtat ännu'}
 function actionLink(url,txt){return '<a class="actionlink" href="'+esc(url)+'" target="_blank" rel="noopener noreferrer">'+esc(txt)+' ↗</a>'}
-const chesscom='https://www.chess.com',lichess='https://lichess.org',chessstriveURL='https://chessstrive.com';
+const chesscom='https://www.chess.com',lichess='https://lichess.org',chessstriveURL='https://www.chesstrive.com';
 function heading(title,sub){return '<h1>'+esc(title)+'</h1>'+(sub?'<p class="subhead">'+esc(sub)+'</p>':'')}
 function tbl(head,rows){return '<div class="minitable-wrap"><table class="minitable"><thead><tr>'+head.map(x=>'<th scope="col">'+esc(x)+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr>'+r.map(v=>'<td>'+esc(v)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>'}
 function button(txt,js,cls=''){return '<button class="'+cls+'" onclick="'+esc(js)+'">'+esc(txt)+'</button>'}
